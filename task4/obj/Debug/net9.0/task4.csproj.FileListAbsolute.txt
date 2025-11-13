@@ -1,0 +1,14 @@
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/bin/Debug/net9.0/task4
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/bin/Debug/net9.0/task4.deps.json
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/bin/Debug/net9.0/task4.runtimeconfig.json
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/bin/Debug/net9.0/task4.dll
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/bin/Debug/net9.0/task4.pdb
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.AssemblyInfoInputs.cache
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.AssemblyInfo.cs
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.csproj.CoreCompileInputs.cache
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.dll
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/refint/task4.dll
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.pdb
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/task4.genruntimeconfig.cache
+/Users/bishwashkatuwal/Documents/csharp wala/worshop3/task4/obj/Debug/net9.0/ref/task4.dll
